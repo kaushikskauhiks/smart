@@ -1,0 +1,54 @@
+:root {
+  /* Core Surfaces */
+  --bg-primary: #04060d;
+  --bg-secondary: #080d1a;
+  --bg-navy: #0c1428;
+  --bg-card: rgba(13, 20, 38, 0.62);
+  --bg-card-hover: rgba(18, 28, 52, 0.78);
+  --bg-glass: rgba(10, 16, 32, 0.72);
+
+  /* Borders & Glows */
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --border-glow: rgba(99, 102, 241, 0.42);
+  --shadow-card: 0 18px 45px -18px rgba(0, 0, 0, 0.75);
+  --shadow-glow: 0 0 36px -8px rgba(59, 130, 246, 0.32);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Text Colors */
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-dim: #64748b;
+
+  /* Brand Accents (Blue -> Purple) */
+  --accent-blue: #3b82f6;
+  --accent-cyan: #38bdf8;
+  --accent-indigo: #6366f1;
+  --accent-purple: #8b5cf6;
+  --accent-violet: #a855f7;
+  --gradient-brand: linear-gradient(135deg, #38bdf8 0%, #3b82f6 45%, #8b5cf6 100%);
+  --gradient-text: linear-gradient(120deg, #e0f2fe 0%, #60a5fa 45%, #a78bfa 100%);
+  --gradient-border: linear-gradient(135deg, rgba(56, 189, 248, 0.45), rgba(139, 92, 246, 0.45));
+
+  /* Status Colors */
+  --status-success: #34d399;
+  --status-warning: #fbbf24;
+  --status-error: #f87171;
+
+  /* Layout & Spacing */
+  --nav-height: 76px;
+  --container-max: 1180px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 9999px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-out);
+  --transition-base: 300ms var(--ease-out);
+}
